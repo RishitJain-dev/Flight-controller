@@ -33,3 +33,6 @@ Id,Designator,Footprint,Qty,Part / Value,Approx unit price (USD),Approx line tot
 32,U15,WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm,1,W25Q128JVPIQ,2.50,2.50,https://www.digikey.com/en/products/result?keywords=W25Q128JVPIQ,https://www.mouser.com/c/?q=W25Q128JVPIQ,https://www.lcsc.com/search?q=W25Q128JVPIQ
 33,Y1,Crystal_HC49-4H_Vertical,1,8 MHz crystal,0.40,0.40,https://www.digikey.com/en/products/result?keywords=8MHz+HC49+crystal,https://www.mouser.com/c/?q=8MHz+HC49+crystal,https://www.lcsc.com/search?q=8MHz+HC49+crystal
 34,Y2,Oscillator_SMD_Kyocera_2520-6Pin_2.5x2.0mm,1,KT2520K-T oscillator,1.50,1.50,https://www.digikey.com/en/products/result?keywords=KT2520K,https://www.mouser.com/c/?q=KT2520K,https://www.lcsc.com/search?q=KT2520K
+,Parts subtotal,,104,,,49.15,,,
+,PCB + assembly,,1,Fabrication and assembly,50.00,50.00,,,
+,TOTAL,,,,,99.15,,,
